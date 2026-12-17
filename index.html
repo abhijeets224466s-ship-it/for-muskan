@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7a9c4"><title>For Muskan 💗</title>
+<style>
+:root{--pink:#ef7fa8;--deep:#a92f61;--ink:#5b2940}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,serif;background:linear-gradient(145deg,#fff8fb,#ffe3ed 48%,#ffd0e0);overflow-x:hidden}
+#floaters{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.floater{position:absolute;bottom:-50px;color:#e75c91;opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.55}100%{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.wrap{position:relative;z-index:1;width:min(92%,720px);margin:auto;padding:30px 0 55px}.top{text-align:center;padding:28px 12px 24px}
+.pill{display:inline-block;padding:8px 14px;border:1px solid #f4b2c9;border-radius:999px;background:#ffffff9c;font:700 11px Arial;letter-spacing:2px;text-transform:uppercase;color:#b34870}
+h1{font-size:clamp(3.3rem,13vw,6.4rem);line-height:.98;margin:20px 0 12px;color:var(--deep);font-weight:500;text-shadow:0 7px 25px #e98eae55}
+.sub{font-size:1.1rem;line-height:1.8;max-width:490px;margin:auto;color:#82425e}.heart{font-size:60px;display:inline-block;animation:beat 1.5s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+.panel{margin:18px 0;padding:clamp(21px,5vw,34px);border:1px solid white;border-radius:27px;background:#ffffffd4;box-shadow:0 18px 45px #9f3d6518;backdrop-filter:blur(10px)}
+.kicker{font:700 11px Arial;letter-spacing:2px;text-transform:uppercase;color:#bd547b}h2{font-size:1.65rem;font-weight:500;color:var(--deep);margin:9px 0 15px}p{line-height:1.85}
+.intro{text-align:center}.btn{display:block;width:100%;border:0;border-radius:999px;padding:15px 20px;margin-top:10px;background:linear-gradient(110deg,#f08caf,#d94d83);color:white;font:700 15px Arial;box-shadow:0 10px 22px #d94d8338;cursor:pointer}
+.btn.secondary{background:#fff;color:#b13d6c;border:1px solid #f0a9c2;box-shadow:none}
+.letter{display:none;margin-top:20px;padding:22px;border-radius:18px;background:linear-gradient(140deg,#fff8fb,#fff);border:1px solid #f8d3e0;line-height:2;font-size:1.07rem;white-space:pre-line;animation:show .55s ease both}
+@keyframes show{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.signature{text-align:right;font-style:italic;color:#b13d6c;margin-top:14px}.surprise{display:none;text-align:center;margin-top:20px;padding:24px 16px;border-radius:20px;background:#fff3f8;border:1px dashed #e99bb8;animation:show .6s ease both}
+.surprise .big{font-size:42px}.surprise p{font-size:1.1rem;margin:8px 0}.note{text-align:center;font-size:.9rem;color:#96516e}footer{text-align:center;font:12px Arial;color:#a65b79;padding:22px 0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body><div id="floaters" aria-hidden="true"></div><main class="wrap">
+<header class="top"><span class="pill">A little surprise made for you</span><div class="heart">💗</div><h1>Muskan</h1><p class="sub">Tumhare liye ek chhota sa page…<br>bas ek wajah, tumhari smile. 🌷</p></header>
+<section class="panel intro"><div class="kicker">Just for you</div><h2>Hey, Muskan! ✨</h2><p>Is page par kuch chhoti si baatein chhupi hain. Aaram se dekho — ye sirf tumhare liye banaya hai. 💕</p>
+<button class="btn" id="letterBtn">Open your letter 💌</button>
+<div class="letter" id="letter" aria-live="polite">Dear Muskan,
+
+Kabhi-kabhi kisi ki ek smile poore din ko behtar bana deti hai. Tumhari smile bhi mere liye kuch aisi hi hai.
+
+Tumhari chhoti-chhoti baatein aur tumhara apna andaaz is page ko banane ki wajah bane. Bas kehna tha ki tum mere liye special ho.
+
+Hamesha khush rehna, apne sapne poore karna aur yun hi muskurati rehna. 💗
+<div class="signature">With lots of care,<br>Someone who thinks you're special</div></div></section>
+<section class="panel"><div class="kicker">One last little thing</div><h2>Ready for a surprise? 🎀</h2><p>Ek button aur… phir tumhare liye ek chhota sa message.</p>
+<button class="btn secondary" id="surpriseBtn">Tap for a surprise ✨</button>
+<div class="surprise" id="surprise" aria-live="polite"><div class="big">🌸💖🌸</div><p><strong>Muskan, keep shining!</strong></p><p>May your days be full of laughter, lovely moments and reasons to smile.</p><div>Sending good vibes your way 💗</div></div></section>
+<p class="note">Made with care, just for Muskan.</p><footer>💗 A small page with a big smile in mind 💗</footer></main>
+<script>
+const holder=document.getElementById('floaters'),icons=['♡','♥','✿','💗'];
+for(let i=0;i<26;i++){const el=document.createElement('span');el.className='floater';el.textContent=icons[i%icons.length];el.style.left=(Math.random()*100)+'%';el.style.fontSize=(15+Math.random()*19)+'px';el.style.animationDuration=(9+Math.random()*10)+'s';el.style.animationDelay=(-Math.random()*18)+'s';holder.appendChild(el)}
+document.getElementById('letterBtn').addEventListener('click',()=>{const x=document.getElementById('letter');x.style.display='block';document.getElementById('letterBtn').textContent='Your letter is open 💗';x.scrollIntoView({behavior:'smooth',block:'nearest'})});
+document.getElementById('surpriseBtn').addEventListener('click',()=>{const x=document.getElementById('surprise');x.style.display='block';document.getElementById('surpriseBtn').textContent='Surprise unlocked 💝';x.scrollIntoView({behavior:'smooth',block:'nearest'})});
+</script></body></html>
